@@ -4,7 +4,6 @@
 @media (prefers-color-scheme: light){.card{fill:#f6f8fa;stroke:#d0d7de}.name{fill:#1f2328}.sub{fill:#59636e}.body{fill:#3d444d}.chip{stroke:#d0d7de}.chiptxt{fill:#59636e}}
 </style>
 <rect class="card" x=".5" y=".5" width="399" height="199" rx="10"/>
-<path d="M.5 10.5a10 10 0 0 1 10-10H14V199.5h-3.5a10 10 0 0 1-10-10z" fill="#0891b2"/>
 <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <text class="name" x="26" y="44" font-size="21" font-weight="700">StockFlow</text>
 <text class="sub" x="26" y="66" font-size="13.5">Inventory and sales ERP</text>

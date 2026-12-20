@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Ali Ahmad Al Jama, Software Developer">
+<style>
+.bg{fill:#161b22;stroke:#30363d}.name{fill:#f0f6fc}.role{fill:#c9d1d9}.meta{fill:#8b949e}
+@media (prefers-color-scheme: light){.bg{fill:#f6f8fa;stroke:#d0d7de}.name{fill:#1f2328}.role{fill:#3d444d}.meta{fill:#59636e}}
+</style>
+<rect class="bg" x=".5" y=".5" width="999" height="279" rx="12"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+<text class="name" x="500" y="136" font-size="64" font-weight="800">Ali Ahmad Al Jama</text>
+<text class="role" x="500" y="186" font-size="24">Software developer building full-stack products</text>
+<text class="meta" x="500" y="222" font-size="16">Computer Science graduate, Dammam, Saudi Arabia</text>
+</g></svg>
