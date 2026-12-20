@@ -18,29 +18,14 @@ Computer Science graduate (Second Honorary Degree) from Imam Abdulrahman Bin Fai
 
 ### Featured work
 
-<table>
-<tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Built with</th></tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/entropy63/stockflow-erp">StockFlow</a></b></td>
-<td valign="top">Inventory and sales ERP. JWT auth, 6-role access control, 17 REST endpoints, Zod validation, fixed-precision money.</td>
-<td valign="top"><img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-0ea5e9?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/entropy63/vr-gaming-glove">VR Gloves</a></b></td>
-<td valign="top">Graduation project: immersive hand-interaction system for VR.</td>
-<td valign="top"><img src="https://img.shields.io/badge/Hardware-475569?style=flat-square" alt="Hardware"> <img src="https://img.shields.io/badge/VR-8b5cf6?style=flat-square" alt="VR"></td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/entropy63/medication-reminder">Med Reminder</a></b></td>
-<td valign="top">Accessible Android app for medication reminders: reliable alarms, dose tracking, no account needed.</td>
-<td valign="top"><img src="https://img.shields.io/badge/Java-ea580c?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Android-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android"></td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/entropy63/reward-routine-automator">Reward Routine Automator</a></b></td>
-<td valign="top">Chrome extension that runs the daily Bing Rewards routine with human-paced searches. Five builds, plain JS to React.</td>
-<td valign="top"><img src="https://img.shields.io/badge/Chrome%20MV3-4285f4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome MV3"> <img src="https://img.shields.io/badge/React-0ea5e9?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/entropy63/stockflow-erp"><img src="assets/card-stockflow.svg" alt="StockFlow" width="49%"></a> 
+<a href="https://github.com/entropy63/vr-gaming-glove"><img src="assets/card-vr-gloves.svg" alt="VR Gloves" width="49%"></a><br>
+<a href="https://github.com/entropy63/medication-reminder"><img src="assets/card-med-reminder.svg" alt="Med Reminder" width="49%"></a> 
+<a href="https://github.com/entropy63/reward-routine-automator"><img src="assets/card-reward-routine.svg" alt="Reward Routine Automator" width="49%"></a><br>
+
+</div>
 
 ### Tech I use
 
