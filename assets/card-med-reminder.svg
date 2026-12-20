@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="490" height="240" viewBox="0 0 490 240" role="img" aria-label="Med Reminder: Accessible medication reminders: reliable alarms, dose tracking, no account needed.">
-<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
-<radialGradient id="g" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#34d399" stop-opacity=".28"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient></defs>
-<rect width="490" height="240" rx="18" fill="url(#b)"/><rect width="490" height="240" rx="18" fill="url(#g)"/>
-<rect x=".5" y=".5" width="489" height="239" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".12"/>
-<g font-family="Inter,'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
-<text x="28" y="50" font-size="22" font-weight="700" fill="#f8fafc">Med Reminder</text>
-<text x="28" y="74" font-size="13" fill="#34d399" letter-spacing="1.5">ANDROID APP</text>
-<text x="28" y="108" font-size="15" fill="#cbd5e1">Accessible medication reminders: reliable alarms,</text><text x="28" y="130" font-size="15" fill="#cbd5e1">dose tracking, no account needed.</text><rect x="28" y="190" width="52" height="26" rx="13" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".45"/><text x="54" y="207" font-size="12.5" fill="#34d399" text-anchor="middle" font-weight="600">Java</text><rect x="88" y="190" width="75" height="26" rx="13" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".45"/><text x="126" y="207" font-size="12.5" fill="#34d399" text-anchor="middle" font-weight="600">Android</text></g></svg>
+<style>
+.card{fill:#161b22;stroke:#30363d}.name{fill:#f0f6fc}.sub{fill:#8b949e}.body{fill:#c9d1d9}.chip{fill:none;stroke:#30363d}.chiptxt{fill:#8b949e}
+@media (prefers-color-scheme: light){.card{fill:#f6f8fa;stroke:#d0d7de}.name{fill:#1f2328}.sub{fill:#59636e}.body{fill:#3d444d}.chip{stroke:#d0d7de}.chiptxt{fill:#59636e}}
+</style>
+<rect class="card" x=".5" y=".5" width="489" height="239" rx="10"/>
+<path d="M.5 10.5a10 10 0 0 1 10-10H14V239.5h-3.5a10 10 0 0 1-10-10z" fill="#059669"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text class="name" x="30" y="52" font-size="23" font-weight="700">Med Reminder</text>
+<text class="sub" x="30" y="76" font-size="14">Android app</text>
+<text class="body" x="30" y="112" font-size="15">Accessible medication reminders: reliable alarms,</text><text class="body" x="30" y="135" font-size="15">dose tracking, no account needed.</text><rect class="chip" x="30" y="192" width="51" height="26" rx="6"/><text class="chiptxt" x="55" y="209" font-size="12.5" text-anchor="middle">Java</text><rect class="chip" x="89" y="192" width="73" height="26" rx="6"/><text class="chiptxt" x="126" y="209" font-size="12.5" text-anchor="middle">Android</text></g></svg>
